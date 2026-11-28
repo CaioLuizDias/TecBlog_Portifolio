@@ -14,6 +14,7 @@ body {
 img {
 	max-width: 100%;
 	height: auto;
+	display: block;
 }
 
 /*
@@ -34,23 +35,30 @@ img {
 	max-width: 920px;
 	margin: 0 auto;
 	padding: 15px;
-	overflow: hidden;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 20px;
 }
 
 #area-postagens {
-	width: 660px;
-	float: left;
+	flex: 1;
+	min-width: 0;
 }
 
 #area-lateral {
+	flex: 0 0 240px;
 	width: 240px;
-	float: right;
 }
 
 .postagem {
 	padding: 20px;
 	margin-bottom: 20px;
 	background: white;
+}
+
+.postagem p {
+	margin-bottom: 10px;
 }
 
 .conteudo-lateral {
@@ -66,7 +74,8 @@ img {
 }
 
 #rodape {
-	clear: both;
+	flex: 0 0 100%;
+	width: 100%;
 	text-align: center;
 	padding: 15px;
 	background: #CCC;
@@ -143,10 +152,15 @@ h3 {
 		margin: 2px;
 	}
 
+	#area-principal {
+		flex-direction: column;
+		gap: 0;
+	}
+
 	#area-postagens,
 	#area-lateral {
-		float: none;
 		width: 100%;
+		flex: none;
 	}
 
 	.postagem {
