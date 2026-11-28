@@ -34,17 +34,16 @@ img {
 	max-width: 920px;
 	margin: 0 auto;
 	padding: 15px;
+	overflow: hidden;
 }
 
 #area-postagens {
 	width: 660px;
-	max-width: 100%;
 	float: left;
 }
 
 #area-lateral {
 	width: 240px;
-	max-width: 100%;
 	float: right;
 }
 
