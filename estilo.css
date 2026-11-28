@@ -2,12 +2,18 @@
 * {
 	margin: 0;
 	padding: 0;
+	box-sizing: border-box;
 }
 
 body {
 	font-size: 1em;
 	font-family: "trebuchet MS", Helvetica, sans-serif;
 	background: #e6e6e6;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
 }
 
 /*
@@ -24,18 +30,21 @@ body {
 }
 
 #area-principal {
-	width: 920px;
+	width: 100%;
+	max-width: 920px;
 	margin: 0 auto;
 	padding: 15px;
 }
 
 #area-postagens {
 	width: 660px;
+	max-width: 100%;
 	float: left;
 }
 
 #area-lateral {
 	width: 240px;
+	max-width: 100%;
 	float: right;
 }
 
@@ -49,7 +58,6 @@ body {
 	background: white;
 	padding: 10px;
 	margin-bottom: 20px;
-
 }
 
 .postagem-lateral {
@@ -64,6 +72,7 @@ body {
 	padding: 15px;
 	background: #CCC;
 }
+
 /*
 **** Formatação menu ****
 */
@@ -81,13 +90,16 @@ a:hover {
 
 #area-cabecalho a:link, #area-cabecalho a:visited {
 	color: #FFF;
-	padding: 8px 12px
+	padding: 8px 12px;
+	display: inline-block;
 }
+
 #area-cabecalho a:hover {
 	color: #f7b600;
 	background: #FFF;
 	text-decoration: none;
 }
+
 /*
 **** Formatação em geral ****
 */
@@ -116,4 +128,29 @@ h3 {
 	padding-bottom: 10px;
 	margin-bottom: 10px;
 	display: block;
+}
+
+/*
+**** Responsividade (Celular e Tablet) ****
+*/
+@media (max-width: 768px) {
+	h1 {
+		font-size: 2em;
+	}
+
+	#area-menu a:link,
+	#area-menu a:visited {
+		padding: 6px 8px;
+		margin: 2px;
+	}
+
+	#area-postagens,
+	#area-lateral {
+		float: none;
+		width: 100%;
+	}
+
+	.postagem {
+		padding: 15px;
+	}
 }
