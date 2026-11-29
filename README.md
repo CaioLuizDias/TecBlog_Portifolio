@@ -24,7 +24,7 @@ O **TecBlog** simula um portal de notícias e artigos de tecnologia com navegaç
 ## Como visualizar localmente
 
 ```bash
-git clone https://github.com/CaioLuizDias/TecBlog_Portifolio.git
+git clone [https://github.com/CaioLuizDias/TecBlog_Portifolio.git](https://github.com/CaioLuizDias/TecBlog_Portifolio.git)
 cd TecBlog_Portifolio
 ```
 
