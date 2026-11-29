@@ -27,5 +27,10 @@ O **TecBlog** simula um portal de notícias e artigos de tecnologia com navegaç
 git clone [https://github.com/CaioLuizDias/TecBlog_Portifolio.git](https://github.com/CaioLuizDias/TecBlog_Portifolio.git)
 cd TecBlog_Portifolio
 ```
+## Autor — TecBlog
 
+**Caio Luiz Dias**
+
+- **GitHub:** [CaioLuizDias](https://github.com/CaioLuizDias)
+- **Projeto TecBlog no ar:** [caioluizdias.github.io/TecBlog_Portifolio](https://caioluizdias.github.io/TecBlog_Portifolio/)
 
