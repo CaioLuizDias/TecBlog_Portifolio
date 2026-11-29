@@ -29,10 +29,8 @@ cd TecBlog_Portifolio
 ```
 
 ## Autor
-Caio Luiz Dias
 
-LinkedIn: caio-luiz-dias-19438a100
-
-GitHub: CaioLuizDias
-
-Portfólio em Python & Flask: portifolio-python-i1h3.onrender.com
+**Caio Luiz Dias**
+- LinkedIn: [caio-luiz-dias-19438a100](https://www.linkedin.com/in/caio-luiz-dias-19438a100)
+- GitHub: [CaioLuizDias](https://github.com/CaioLuizDias)
+- Portfólio em Python & Flask: [portifolio-python-i1h3.onrender.com](https://portifolio-python-i1h3.onrender.com)
