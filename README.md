@@ -28,7 +28,7 @@ git clone [https://github.com/CaioLuizDias/TecBlog_Portifolio.git](https://githu
 cd TecBlog_Portifolio
 ```
 
-##Autor
+## Autor
 Caio Luiz Dias
 
 LinkedIn: caio-luiz-dias-19438a100
